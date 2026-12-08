@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel NZ - Home</title>
+  <!-- Font Awesome icons (from the CSS 03 lecture) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- HEADER: logo and navigation -->
+  <header id="site-header">
+    <a href="index.html" class="logo">Travel NZ</a>
+
+    <!-- Hamburger button (only shown on tablet and mobile) -->
+    <button id="menu-button" type="button" aria-label="Open menu">&#9776;</button>
+
+    <nav id="site-nav">
+      <ul>
+        <li><a href="index.html" class="current">Home</a></li>
+        <li><a href="tour.html">Tour</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn-primary">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- SLIDESHOW: three tour photos -->
+    <section id="slideshow">
+
+      <div class="slide active">
+        <img src="images/milford-sound.jpg" alt="Mountains and calm water at Milford Sound">
+        <div class="slide-text">
+          <h1>Discover New Zealand</h1>
+          <p>Cruise past waterfalls and towering peaks in Fiordland.</p>
+          <a href="tour.html" class="btn-primary">Book Now</a>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="images/hobbiton.jpg" alt="Green hills and hobbit holes at the Hobbiton Movie Set">
+        <div class="slide-text">
+          <h2>Walk through the Shire</h2>
+          <p>Visit the Hobbiton Movie Set and see the hobbit holes.</p>
+          <a href="tour.html" class="btn-primary">Book Now</a>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="images/queenstown.jpg" alt="Lake and mountains at Queenstown">
+        <div class="slide-text">
+          <h2>Adventure starts here</h2>
+          <p>Try jet boating, hiking and great views in Queenstown.</p>
+          <a href="tour.html" class="btn-primary">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Slideshow controls -->
+      <div id="slide-controls">
+        <button type="button" id="prev-button" aria-label="Previous slide">&#10094;</button>
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <button type="button" id="next-button" aria-label="Next slide">&#10095;</button>
+      </div>
+
+    </section>
+
+    <!-- WELCOME -->
+    <section id="welcome">
+      <p class="label">Welcome to Travel NZ</p>
+      <h2>Your guide to the best of New Zealand</h2>
+      <p>Travel NZ runs small-group guided tours to the country's most loved places, from Fiordland to the Bay of Islands. We take care of the planning so you can enjoy the trip.</p>
+    </section>
+
+    <!-- WHAT WE OFFER: three cards -->
+    <section id="offer">
+      <p class="label">Why book with us</p>
+      <h2>Everything you need in one place</h2>
+      <div class="card-row">
+        <div class="card">
+          <span class="icon"><i class="fas fa-check-circle"></i></span>
+          <h3>Guided tours</h3>
+          <p>Local guides at every destination.</p>
+        </div>
+        <div class="card">
+          <span class="icon"><i class="fas fa-calendar-alt"></i></span>
+          <h3>Easy booking</h3>
+          <p>Pick a tour and send a request in minutes.</p>
+        </div>
+        <div class="card">
+          <span class="icon"><i class="fas fa-star"></i></span>
+          <h3>Real reviews</h3>
+          <p>Read what other travellers say.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS: three reviews -->
+    <section id="testimonials">
+      <p class="label">Testimonials</p>
+      <h2>What our travellers say</h2>
+      <div class="card-row">
+        <blockquote class="card">
+          <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <p>"The Milford Sound cruise was the highlight of our whole trip."</p>
+          <p class="person"><strong>Sarah M.</strong><br>Melbourne, Australia</p>
+        </blockquote>
+        <blockquote class="card">
+          <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <p>"Booking was easy and our guide was amazing."</p>
+          <p class="person"><strong>James T.</strong><br>Seattle, USA</p>
+        </blockquote>
+        <blockquote class="card">
+          <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <p>"Everything was organised perfectly. Highly recommend."</p>
+          <p class="person"><strong>Mei L.</strong><br>Shanghai, China</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section id="cta">
+      <p class="label">Start planning</p>
+      <h2>Ready to explore New Zealand?</h2>
+      <p>Browse our tours or get in touch and we'll help you choose.</p>
+      <a href="tour.html" class="btn-primary">View Tours</a>
+      <a href="contact.html" class="btn-outline">Contact Us</a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="site-footer">
+    <div class="footer-box">
+      <h3>Travel NZ</h3>
+      <p>Guided tours across Aotearoa New Zealand.</p>
+    </div>
+    <div class="footer-box">
+      <h3>Quick links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tour.html">Tour</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>12 Queen Street, Auckland 1010<br>+64 9 123 4567<br>info@travelnz.co.nz</p>
+    </div>
+    <p id="copyright">&copy; 2026 Travel NZ. All rights reserved.</p>
+  </footer>
+
+  <!-- Scroll to top button (shown after scrolling down) -->
+  <button id="top-button" type="button" aria-label="Back to top">&#8593;</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

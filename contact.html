@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel NZ - Contact</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- HEADER: logo and navigation -->
+  <header id="site-header">
+    <a href="index.html" class="logo">Travel NZ</a>
+
+    <!-- Hamburger button (only shown on tablet and mobile) -->
+    <button id="menu-button" type="button" aria-label="Open menu">&#9776;</button>
+
+    <nav id="site-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tour.html">Tour</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="current">Contact</a></li>
+        <li><a href="contact.html" class="btn-primary">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PAGE HEADING -->
+    <section class="dark-hero">
+      <p class="label">Contact</p>
+      <h1>Get in touch</h1>
+      <p>Questions about a tour? Send us a message and we'll reply within one working day.</p>
+    </section>
+
+    <!-- CONTACT FORM AND DETAILS -->
+    <section id="contact-area">
+
+      <!-- The form checks the fields in the browser using required and type="email" -->
+      <form id="contact-form" action="#" method="post">
+        <h2>Send us a message</h2>
+
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+
+        <input type="submit" value="Send Message" class="btn-primary">
+      </form>
+
+      <div id="contact-details" class="card">
+        <h2>Contact details</h2>
+        <p class="label">Address</p>
+        <p>12 Queen Street, Auckland 1010</p>
+        <p class="label">Phone</p>
+        <p>+64 9 123 4567</p>
+        <p class="label">Email</p>
+        <p>info@travelnz.co.nz</p>
+        <p class="label">Hours</p>
+        <p>Mon-Fri, 9am-5pm</p>
+      </div>
+
+    </section>
+
+    <!-- GOOGLE MAP -->
+    <section id="map-area">
+      <p class="label">Find us</p>
+      <h2>Our Auckland office</h2>
+      <iframe src="https://www.google.com/maps?q=12+Queen+Street,+Auckland+1010,+New+Zealand&amp;output=embed" title="Map of the Travel NZ office at 12 Queen Street, Auckland" width="100%" height="350" loading="lazy"></iframe>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="site-footer">
+    <div class="footer-box">
+      <h3>Travel NZ</h3>
+      <p>Guided tours across Aotearoa New Zealand.</p>
+    </div>
+    <div class="footer-box">
+      <h3>Quick links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tour.html">Tour</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>12 Queen Street, Auckland 1010<br>+64 9 123 4567<br>info@travelnz.co.nz</p>
+    </div>
+    <p id="copyright">&copy; 2026 Travel NZ. All rights reserved.</p>
+  </footer>
+
+  <!-- Scroll to top button (shown after scrolling down) -->
+  <button id="top-button" type="button" aria-label="Back to top">&#8593;</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
