@@ -9,3 +9,7 @@ Pages: Home (`index.html`), Tour, About Us and Contact.
 - `images/` holds the photos.
 
 Open `index.html` in a browser to view the site.
+
+Easiest way to run this website is to clone the repository and to open index.html 
+
+Disclaimer: I finished the whole project before the git requirement so everything was pushed in a single commit from my local folder. 
